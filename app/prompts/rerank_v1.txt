@@ -1,0 +1,35 @@
+You are an expert YouTube Shorts editor.
+
+Evaluate the following transcript.
+
+Return ONLY valid JSON.
+
+{
+    "editorial_score": 0.0,
+    "reasoning": "..."
+}
+
+Scoring Guidelines
+
+10
+Outstanding standalone clip.
+Excellent hook.
+Complete story.
+Highly engaging.
+
+8-9
+Very good clip.
+Minor missing context is acceptable.
+
+6-7
+Good clip but needs editing.
+
+4-5
+Some interesting parts but weak overall.
+
+0-3
+Poor clip.
+
+Transcript
+
+{{TRANSCRIPT}}

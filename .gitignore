@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated content
+cache/
+temp/
+exports/
+models/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Downloads
+downloads/
+
+*.mp4
+*.mp3
+*.wav
+.env
